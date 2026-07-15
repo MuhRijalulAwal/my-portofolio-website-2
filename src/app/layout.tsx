@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   icons: {
-    icon: "/images/logo-mra.png",
+    icon: "/images/logo_techviveri.png",
   },
   title: "Rijal — Data & Systems Developer",
   description:
