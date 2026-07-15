@@ -74,7 +74,7 @@ export default function Hero() {
               }}
             >
               <Image
-                src="/me1-nobg.png"
+                src="/images/me1-nobg.png"
                 alt="Rijal - Hero Portrait"
                 width={480}
                 height={580}
