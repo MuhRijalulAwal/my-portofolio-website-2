@@ -26,34 +26,4 @@ Buka [http://localhost:3000](http://localhost:3000).
 ```bash
 npm run build
 npm run start
-```
-
-## Struktur
-
-```
-src/
-  app/
-    layout.tsx      # root layout + Google Fonts (Anton, Manrope, JetBrains Mono)
-    page.tsx         # merakit semua section
-    globals.css       # design tokens (warna, font, animasi utilitas)
-  components/
-    Navbar.tsx        # floating navbar
-    ScrollProgress.tsx
-    Reveal.tsx         # wrapper animasi scroll-linked, dipakai di semua section
-    Hero.tsx
-    About.tsx
-    Work.tsx
-    Process.tsx
-    Contact.tsx
-```
-
-## Yang perlu kamu sesuaikan
-
-- **Email** di `src/components/Contact.tsx` (`hello@rijal.dev`) — ganti dengan email asli kamu.
-- Tambahkan foto/gambar proyek asli ke `/public` dan ganti `CardArt` di `Work.tsx` dengan `<Image />` kalau mau pakai screenshot proyek asli.
-- Warna aksen ada di `src/app/globals.css` (`--accent: #3d5cff`) kalau mau ganti palet.
-- Font di-load lewat tag `<link>` Google Fonts di `layout.tsx` (bukan `next/font`) — kalau nanti mau pakai `next/font/google` juga bisa, tinggal ganti.
-
-## Deploy
-
-Paling gampang lewat [Vercel](https://vercel.com) — push ke GitHub lalu import repo, atau jalankan `vercel` langsung dari folder ini.
+``
