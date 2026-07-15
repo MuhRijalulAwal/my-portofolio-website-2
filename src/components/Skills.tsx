@@ -251,8 +251,8 @@ export default function Skills() {
                 {/* Pulsing glow dots on rings */}
                 {glowDots.map(({ r, deg }, idx) => {
                   const rad = (deg * Math.PI) / 180;
-                  const dx = CX + r * Math.cos(rad);
-                  const dy = CX + r * Math.sin(rad);
+                  const dx = Math.round(CX + r * Math.cos(rad));
+                  const dy = Math.round(CX + r * Math.sin(rad));
                   return (
                     <motion.circle
                       key={idx}
