@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  icons: {
+    icon: "/images/logo-mra.png",
+  },
   title: "Rijal — Data & Systems Developer",
   description:
     "Portfolio Muhammad Rijalul Awal — Data & Systems Developer. Membangun dashboard, sistem KPI, dan tools internal yang presisi dan reliable.",
