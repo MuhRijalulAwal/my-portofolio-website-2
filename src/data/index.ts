@@ -9,3 +9,5 @@ export { projects, statusConfig } from "./projects";
 export type { ProjectStatus }  from "./projects";
 export { innerSkills, outerSkills } from "./skills";
 export type { TechItem }       from "./skills";
+export { certificates }        from "./certificates";
+export type { CertificateItem } from "./certificates";

@@ -7,6 +7,7 @@ import Skills from "@/components/Skills";
 import Work from "@/components/Work";
 import Process from "@/components/Process";
 import Contact from "@/components/Contact";
+import Certificates from "@/components/Certificates";
 
 export default function Home() {
   return (
@@ -15,10 +16,11 @@ export default function Home() {
       <Navbar />
       <Hero />
       <About />
-      <Experience />
       <Skills />
+      <Experience />
       <Work />
-      <Process />
+      <Certificates />
+      {/* <Process /> */}
       <Contact />
     </main>
   );

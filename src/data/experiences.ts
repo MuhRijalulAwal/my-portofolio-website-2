@@ -46,6 +46,15 @@ export const experienceTimeline: ExperienceItem[] = [
   },
   {
     year: "2024",
+    company: "JogjaMlaku",
+    role: "UI Designer",
+    description:
+      "Designed the full user interface for a Jogjakarta tourism web platform — from wireframes to high-fidelity prototypes focused on accessibility and local culture.",
+    technologies: ["UI Designer"],
+    status: "Freelance",
+  },
+  {
+    year: "2024",
     company: "Kementerian Pertahanan RI",
     role: "Internship IT Staff",
     description:
@@ -54,13 +63,13 @@ export const experienceTimeline: ExperienceItem[] = [
     status: "Completed",
   },
   {
-    year: "2024",
-    company: "JogjaMlaku",
-    role: "UI Designer",
+    year: "2022 - 2024",
+    company: "Universitas Ahmad Dahlan",
+    role: "Laboratory Teaching Assistant",
     description:
-      "Designed the full user interface for a Jogjakarta tourism web platform — from wireframes to high-fidelity prototypes focused on accessibility and local culture.",
-    technologies: ["UI Designer"],
-    status: "Freelance",
+      "Assisting students with practical assignments in the programming laboratory, and helping improve the quality of learning for students.",
+    technologies: ["Java", "Python", "Data Structures", "Object-Oriented Programming"],
+    status: "Completed",
   },
   {
     year: "2023",
